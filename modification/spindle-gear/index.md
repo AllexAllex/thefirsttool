@@ -7,7 +7,7 @@
 <img src="spindle-gear-1.jpg" alt="drawing" width="400"/><img src="spindle-gear-2.jpg" alt="drawing" width="400"/>
 <img src="spindle-gear-3.jpg" alt="drawing" width="400"/>
 
-2. Делаю внутреннее кольцо на который будет насаживаться зубчатый венец, в кольце должно быть отверстие под посадку на вал шпинделя 15мм
+2. Делаю внутреннее кольцо на который будет насаживаться зубчатый венец, в кольце должно быть отверстие под посадку на вал шпинделя 15 мм
 
 <img src="spindle-gear-4.jpg" alt="drawing" width="400"/><img src="spindle-gear-5.jpg" alt="drawing" width="400"/>
 
